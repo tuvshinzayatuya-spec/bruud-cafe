@@ -1,0 +1,738 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F0EA;
+    font-family: 'Inter', sans-serif;
+    color: #1C1C1C;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    height: 80px;
+    background-color: #FFFFFF;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 16px;
+}
+/* Hero */
+.hero {
+    width: 100%;
+    height: 500px;
+    background-image: url('hero.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: #FFFFFF;
+    margin-bottom: 32px;
+}
+
+.btn {
+    padding: 12px 32px;
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 24px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Menu Section */
+.menu {
+    padding: 80px;
+    text-align: center;
+}
+
+.menu h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.menu-cards {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 32px;
+    width: 380px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #8C7B6B;
+    margin-bottom: 16px;
+}
+
+.card span {
+    font-size: 18px;
+    font-weight: 500;
+}
+/* Footer */
+.footer {
+    background-color: #1C1C1C;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 80px;
+    color: #8C7B6B;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #FFFFFF;
+}
+/* Hover эффектүүд */
+
+/* Navbar холбоосууд */
+.nav-links li {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.nav-links li:hover {
+    color: #8C7B6B;
+}
+
+/* Товч */
+.btn {
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #8C7B6B;
+    transform: scale(1.05);
+}
+
+/* Картууд */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.1);
+}
+/* Navbar линкүүд */
+.nav-links a {
+    text-decoration: none;
+    color: #1C1C1C;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #8C7B6B;
+}
+
+/* Menu Hero */
+.menu-hero {
+    background-color: #1C1C1C;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.menu-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    color: #FFFFFF;
+}
+
+.menu-hero p {
+    font-size: 18px;
+    color: #8C7B6B;
+}
+
+/* Menu Section */
+.menu-section {
+    padding: 60px 80px;
+    border-bottom: 1px solid #E8DDD3;
+}
+
+.menu-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 32px;
+    color: #1C1C1C;
+}
+
+/* Menu Item */
+.menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.menu-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.menu-item p {
+    font-size: 14px;
+    color: #8C7B6B;
+}
+
+.menu-item span {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1C;
+}
+/* About Content */
+.about-content {
+    padding: 80px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
+.about-text p {
+    font-size: 16px;
+    color: #8C7B6B;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.about-values h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
+/* Value Items */
+.value-item {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 16px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.value-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.value-item h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.value-item p {
+    font-size: 14px;
+    color: #8C7B6B;
+    line-height: 1.6;
+}
+/* Contact Content */
+.contact-content {
+    padding: 80px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+/* Contact Info */
+.contact-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 32px;
+}
+
+.info-item {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 16px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.info-item h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.info-item p {
+    font-size: 14px;
+    color: #8C7B6B;
+    line-height: 1.6;
+}
+
+/* Contact Form */
+.contact-form h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 32px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #1C1C1C;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #E8DDD3;
+    border-radius: 12px;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    background-color: #FFFFFF;
+    color: #1C1C1C;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #8C7B6B;
+}
+
+.form-group textarea {
+    height: 140px;
+    resize: none;
+}
+/* Идэвхтэй navbar холбоос */
+.nav-links a.active {
+    color: #1C1C1C;
+    border-bottom: 2px solid #8C7B6B;
+    padding-bottom: 4px;
+}
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navbar */
+.navbar {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Hero */
+.hero-content h1 {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.hero-content p {
+    animation: fadeInUp 0.8s ease 0.2s forwards;
+    opacity: 0;
+}
+
+.hero-content .btn {
+    animation: fadeInUp 0.8s ease 0.4s forwards;
+    opacity: 0;
+}
+
+/* Menu Section */
+.menu h2 {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.card:nth-child(1) {
+    animation: fadeInUp 0.8s ease 0.1s forwards;
+    opacity: 0;
+}
+
+.card:nth-child(2) {
+    animation: fadeInUp 0.8s ease 0.3s forwards;
+    opacity: 0;
+}
+
+.card:nth-child(3) {
+    animation: fadeInUp 0.8s ease 0.5s forwards;
+    opacity: 0;
+}
+
+/* About, Contact хуудасны animation */
+.about-text, .contact-info {
+    animation: fadeInUp 0.8s ease 0.2s forwards;
+    opacity: 0;
+}
+
+.about-values, .contact-form {
+    animation: fadeInUp 0.8s ease 0.4s forwards;
+    opacity: 0;
+}
+
+/* Menu items */
+.menu-item:nth-child(1) { animation: fadeInUp 0.6s ease 0.1s forwards; opacity: 0; }
+.menu-item:nth-child(2) { animation: fadeInUp 0.6s ease 0.2s forwards; opacity: 0; }
+.menu-item:nth-child(3) { animation: fadeInUp 0.6s ease 0.3s forwards; opacity: 0; }
+.menu-item:nth-child(4) { animation: fadeInUp 0.6s ease 0.4s forwards; opacity: 0; }
+.menu-item:nth-child(5) { animation: fadeInUp 0.6s ease 0.5s forwards; opacity: 0; }
+
+/* Value items */
+.value-item:nth-child(1) { animation: fadeInUp 0.6s ease 0.1s forwards; opacity: 0; }
+.value-item:nth-child(2) { animation: fadeInUp 0.6s ease 0.3s forwards; opacity: 0; }
+.value-item:nth-child(3) { animation: fadeInUp 0.6s ease 0.5s forwards; opacity: 0; }
+
+/* Info items */
+.info-item:nth-child(1) { animation: fadeInUp 0.6s ease 0.1s forwards; opacity: 0; }
+.info-item:nth-child(2) { animation: fadeInUp 0.6s ease 0.2s forwards; opacity: 0; }
+.info-item:nth-child(3) { animation: fadeInUp 0.6s ease 0.3s forwards; opacity: 0; }
+.info-item:nth-child(4) { animation: fadeInUp 0.6s ease 0.4s forwards; opacity: 0; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        padding: 0 24px;
+        flex-direction: column;
+        height: auto;
+        padding: 16px 24px;
+        gap: 16px;
+    }
+
+    .nav-links {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Hero */
+    .hero {
+        height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    /* Menu Cards */
+    .menu {
+        padding: 40px 24px;
+    }
+
+    .menu-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+        padding: 32px 24px;
+    }
+
+    .footer {
+        height: auto;
+    }
+
+    /* About */
+    .about-content {
+        padding: 40px 24px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    /* Contact */
+    .contact-content {
+        padding: 40px 24px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    /* Menu Section */
+    .menu-section {
+        padding: 40px 24px;
+    }
+
+    /* Menu Hero */
+    .menu-hero h1 {
+        font-size: 40px;
+    }
+}
+/* Гар утасны нэмэлт засвар */
+@media (max-width: 480px) {
+
+    /* Navbar */
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        font-size: 13px;
+        gap: 12px;
+    }
+
+    /* Hero */
+    .hero {
+        height: 350px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        padding: 0 16px;
+    }
+
+    .btn {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+
+    /* Menu гарчиг */
+    .menu h2 {
+        font-size: 28px;
+    }
+
+    /* Карт */
+    .card {
+        padding: 20px;
+    }
+
+    .card h3 {
+        font-size: 20px;
+    }
+
+    /* About */
+    .about-text h2,
+    .about-values h2 {
+        font-size: 28px;
+    }
+
+    .about-text p {
+        font-size: 14px;
+    }
+
+    /* Contact Form */
+    .contact-form h2,
+    .contact-info h2 {
+        font-size: 28px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 16px;
+    }
+
+    /* Menu Hero */
+    .menu-hero {
+        height: 200px;
+        padding: 0 24px;
+    }
+
+    .menu-hero h1 {
+        font-size: 32px;
+    }
+
+    .menu-hero p {
+        font-size: 14px;
+    }
+
+    /* Menu item */
+    .menu-item {
+        padding: 16px;
+    }
+
+    .menu-item h3 {
+        font-size: 16px;
+    }
+
+    .menu-item span {
+        font-size: 15px;
+        white-space: nowrap;
+    }
+
+    /* Footer */
+    .footer-logo {
+        font-size: 20px;
+    }
+
+    .footer-content span {
+        font-size: 13px;
+    }
+}
+/* iPad тохиргоо */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    /* Navbar */
+    .navbar {
+        padding: 0 40px;
+    }
+
+    .nav-links {
+        gap: 24px;
+    }
+
+    /* Hero */
+    .hero-content h1 {
+        font-size: 60px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    /* Menu Cards */
+    .menu {
+        padding: 60px 40px;
+    }
+
+    .menu-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        width: 45%;
+    }
+
+    /* About */
+    .about-content {
+        padding: 60px 40px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    /* Contact */
+    .contact-content {
+        padding: 60px 40px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    /* Menu Section */
+    .menu-section {
+        padding: 60px 40px;
+    }
+
+    /* Menu Hero */
+    .menu-hero h1 {
+        font-size: 48px;
+    }
+
+    /* Footer */
+    .footer-content {
+        padding: 0 40px;
+    }
+}
